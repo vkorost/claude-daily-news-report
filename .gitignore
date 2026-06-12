@@ -1,0 +1,8 @@
+# Generated at runtime, never committed
+staging/
+reports/
+logs/
+
+# OS and editor cruft
+.DS_Store
+Thumbs.db
